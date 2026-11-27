@@ -574,7 +574,7 @@
     "name": "나주빛달 회원관리 신규 앱",
     "description": "회원관리",
     "icon": "🏃",
-    "version": "v1",
+    "version": "v2",
     "webUrl": "https://nirc-shared-mwytrf4b.vercel.app",
     "zipUrl": "https://github.com/leesunrain/nirc-shared-mwytrf4b/archive/refs/heads/main.zip",
     "tag": "공용 앱",
@@ -582,6 +582,6 @@
     "hidden": false,
     "repoName": "nirc-shared-mwytrf4b",
     "appId": "oc_mwytrj0a_nvpv264ktk",
-    "updatedAt": "2026-11-27T10:14:56.079Z"
+    "updatedAt": "2026-11-27T12:51:05.579Z"
   }
 ]
