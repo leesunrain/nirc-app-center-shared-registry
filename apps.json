@@ -450,21 +450,6 @@
     "updatedAt": "2026-11-09T14:51:47.621Z"
   },
   {
-    "id": "shared-mu3q2ohr-74mha",
-    "name": "마라톤 훈련 페이스 계산기",
-    "description": "개인별·조별 훈련 페이스와 환경 보정을 계산하는 앱",
-    "icon": "🏃",
-    "version": "v4",
-    "webUrl": "https://nirc-shared-mu3q2d1g.vercel.app",
-    "zipUrl": "https://github.com/leesunrain/nirc-shared-mu3q2d1g/archive/refs/heads/main.zip",
-    "tag": "공용 앱",
-    "access": "staff",
-    "hidden": false,
-    "repoName": "nirc-shared-mu3q2d1g",
-    "appId": "oc_mu3q2eny_klbmuv79l5",
-    "updatedAt": "2026-11-09T15:18:16.895Z"
-  },
-  {
     "id": "shared-mu1jhjnc-lav95",
     "name": "풀대회전 잭다니엘스 훈련 앱",
     "description": "풀대회전 수요일 훈련 세션\n잭다니엘스 T세션",
@@ -583,5 +568,20 @@
     "repoName": "nirc-shared-mwytrf4b",
     "appId": "oc_mwytrj0a_nvpv264ktk",
     "updatedAt": "2026-12-03T07:58:17.206Z"
+  },
+  {
+    "id": "shared-mu3q2ohr-74mha",
+    "name": "마라톤 훈련 페이스 계산기",
+    "description": "개인별·조별 훈련 페이스와 환경 보정을 계산하는 앱",
+    "icon": "🏃",
+    "version": "v5",
+    "webUrl": "https://nirc-shared-mu3q2d1g.vercel.app",
+    "zipUrl": "https://github.com/leesunrain/nirc-shared-mu3q2d1g/archive/refs/heads/main.zip",
+    "tag": "공용 앱",
+    "access": "staff",
+    "hidden": false,
+    "repoName": "nirc-shared-mu3q2d1g",
+    "appId": "oc_mu3q2eny_klbmuv79l5",
+    "updatedAt": "2026-12-21T02:07:20.393Z"
   }
 ]
