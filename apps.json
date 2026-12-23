@@ -583,5 +583,20 @@
     "repoName": "nirc-shared-mu3q2d1g",
     "appId": "oc_mu3q2eny_klbmuv79l5",
     "updatedAt": "2026-12-21T02:07:20.393Z"
+  },
+  {
+    "id": "shared-mxzwmt1v-q0u2d",
+    "name": "마라톤 대회 일정",
+    "description": "",
+    "icon": "🏃",
+    "version": "v1",
+    "webUrl": "https://nirc-shared-mxzwmc1m.vercel.app",
+    "zipUrl": "https://github.com/leesunrain/nirc-shared-mxzwmc1m/archive/refs/heads/main.zip",
+    "tag": "공용 앱",
+    "access": "member",
+    "hidden": false,
+    "repoName": "nirc-shared-mxzwmc1m",
+    "appId": "oc_mxzwmh6h_5dua5mvp4f",
+    "updatedAt": "2026-12-23T09:02:35.155Z"
   }
 ]
