@@ -585,18 +585,18 @@
     "updatedAt": "2026-12-23T09:02:35.155Z"
   },
   {
-    "id": "shared-my22v5wf-qf7vf",
+    "id": "shared-my22v8gc-421wa",
     "name": "26년 마스터즈 상워권 기록 분석",
     "description": "",
     "icon": "🏃",
     "version": "v1",
-    "webUrl": "https://nirc-shared-my22uw6b.vercel.app",
-    "zipUrl": "https://github.com/leesunrain/nirc-shared-my22uw6b/archive/refs/heads/main.zip",
+    "webUrl": "https://nirc-shared-my22uxm3.vercel.app",
+    "zipUrl": "https://github.com/leesunrain/nirc-shared-my22uxm3/archive/refs/heads/main.zip",
     "tag": "공용 앱",
     "access": "public",
     "hidden": false,
-    "repoName": "nirc-shared-my22uw6b",
-    "appId": "oc_my22uz80_knv4ojc7hl",
-    "updatedAt": "2026-12-24T21:32:35.103Z"
+    "repoName": "nirc-shared-my22uxm3",
+    "appId": "oc_my22v0hg_5kp0fwhwtr",
+    "updatedAt": "2026-12-24T21:32:38.413Z"
   }
 ]
